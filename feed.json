@@ -5,9 +5,22 @@
     "home_page_url": "https://thesouthernhorse.github.io/the-southern-horse",
     "feed_url": "https://thesouthernhorse.github.io/the-southern-horse/feed.json",
     "user_comment": "",
+    "icon": "https://thesouthernhorse.github.io/the-southern-horse/media/website/Diseno-sin-titulo-32.png",
     "author": {
         "name": "Jesús Hernández"
     },
     "items": [
+        {
+            "id": "https://thesouthernhorse.github.io/the-southern-horse/cordis-die-nuevo-lanzamiento/",
+            "url": "https://thesouthernhorse.github.io/the-southern-horse/cordis-die-nuevo-lanzamiento/",
+            "title": "&quot;Cordis die&quot; nuevo lanzamiento",
+            "author": {
+                "name": "Jesús Hernández"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-02T10:16:49-05:00",
+            "date_modified": "2026-12-02T10:16:49-05:00"
+        }
     ]
 }
