@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://thesouthernhorse.github.io/the-southern-horse/sitemap.xml
