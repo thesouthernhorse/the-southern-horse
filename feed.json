@@ -11,16 +11,32 @@
     },
     "items": [
         {
+            "id": "https://thesouthernhorse.github.io/the-southern-horse/playlist-metal-instrumental-en-guitarra-electrica/",
+            "url": "https://thesouthernhorse.github.io/the-southern-horse/playlist-metal-instrumental-en-guitarra-electrica/",
+            "title": "Playlist Metal Instrumental en guitarra eléctrica",
+            "summary": "Esta es una selección de canciones instrumentales en guitarra eléctrica.",
+            "content_html": "<p>Esta es una selección de canciones instrumentales en guitarra eléctrica.</p>\n<p> </p>",
+            "author": {
+                "name": "Jesús Hernández"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-02T11:04:09-05:00",
+            "date_modified": "2026-12-02T11:04:09-05:00"
+        },
+        {
             "id": "https://thesouthernhorse.github.io/the-southern-horse/cordis-die-nuevo-lanzamiento/",
             "url": "https://thesouthernhorse.github.io/the-southern-horse/cordis-die-nuevo-lanzamiento/",
             "title": "&quot;Cordis die&quot; nuevo lanzamiento",
+            "summary": "\"Cordis die\" es el más reciente lanzmiento de The Southern Horse. Un álbum de metal instrumental de estudio compuesto por 7 canciones de&hellip;",
+            "content_html": "<p>\"<a href=\"https://thesouthernhorse.github.io/the-southern-horse/discografia/\">Cordis die</a>\" es el más reciente lanzmiento de The Southern Horse. Un álbum de metal instrumental de estudio compuesto por 7 canciones de autoría propia. </p>",
             "author": {
                 "name": "Jesús Hernández"
             },
             "tags": [
             ],
             "date_published": "2026-12-02T10:16:49-05:00",
-            "date_modified": "2026-12-02T10:31:31-05:00"
+            "date_modified": "2026-12-02T10:54:20-05:00"
         }
     ]
 }

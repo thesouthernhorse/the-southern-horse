@@ -3,12 +3,33 @@
     <title>The Southern Horse</title>
     <link href="https://thesouthernhorse.github.io/the-southern-horse/feed.xml" rel="self" />
     <link href="https://thesouthernhorse.github.io/the-southern-horse" />
-    <updated>2026-12-02T10:31:31-05:00</updated>
+    <updated>2026-12-02T11:04:09-05:00</updated>
     <author>
         <name>Jesús Hernández</name>
     </author>
     <id>https://thesouthernhorse.github.io/the-southern-horse</id>
 
+    <entry>
+        <title>Playlist Metal Instrumental en guitarra eléctrica</title>
+        <author>
+            <name>Jesús Hernández</name>
+        </author>
+        <link href="https://thesouthernhorse.github.io/the-southern-horse/playlist-metal-instrumental-en-guitarra-electrica/"/>
+        <id>https://thesouthernhorse.github.io/the-southern-horse/playlist-metal-instrumental-en-guitarra-electrica/</id>
+
+        <updated>2026-12-02T11:04:09-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Esta es una selección de canciones instrumentales en guitarra eléctrica.
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Esta es una selección de canciones instrumentales en guitarra eléctrica.</p>
+<p> </p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>&quot;Cordis die&quot; nuevo lanzamiento</title>
         <author>
@@ -18,7 +39,15 @@
         <id>https://thesouthernhorse.github.io/the-southern-horse/cordis-die-nuevo-lanzamiento/</id>
 
         <updated>2026-12-02T10:16:49-05:00</updated>
-            <summary></summary>
-        <content></content>
+            <summary type="html">
+                <![CDATA[
+                    "Cordis die" es el más reciente lanzmiento de The Southern Horse. Un álbum de metal instrumental de estudio compuesto por 7 canciones de&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>"<a href="https://thesouthernhorse.github.io/the-southern-horse/discografia/">Cordis die</a>" es el más reciente lanzmiento de The Southern Horse. Un álbum de metal instrumental de estudio compuesto por 7 canciones de autoría propia. </p>
+            ]]>
+        </content>
     </entry>
 </feed>
